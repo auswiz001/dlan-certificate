@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Cinzel, EB_Garamond, Great_Vibes, Montserrat } from "next/font/google";
+// @ts-ignore Next.js handles global CSS imports at build time.
 import "./globals.css";
 import PasscodeGate from "@/components/PASSCODEGate";
 const title = Cinzel({ subsets: ["latin"], weight: ["700"], variable: "--font-title" });
