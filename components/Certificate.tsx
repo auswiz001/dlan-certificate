@@ -4,12 +4,13 @@ import type { CSSProperties } from "react";
 export const TEMPLATE_SRC = "/WPS_Photo.png";
 export const CERT_W = 1536;
 export const CERT_H = 1024;
-export const SIGNATURE_SRC = "/width_150.png";
+export const SIGNATURE_SRC = "/sig-dlan.png";
 export type CertificateData = {
   name: string;
   course: string;
   program: string;
   date: string;
+  bg?: string;
 };
 
 const clamp = (n: number, min: number, max: number) => Math.min(max, Math.max(min, n));
@@ -28,7 +29,7 @@ export default function Certificate({ data }: { data: CertificateData }) {
   return (
     <div className="cert">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className="cert-bg" src={TEMPLATE_SRC} width={CERT_W} height={CERT_H} alt="" draggable={false} />
+      <img className="cert-bg" src={data.bg || TEMPLATE_SRC} width={CERT_W} height={CERT_H} alt="" draggable={false} />
 
       {/* Top left: tagline, sitting around the two small diamonds in the template */}
       <span className="t r tag" style={at(248, 137)}>LEARN</span>

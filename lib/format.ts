@@ -5,7 +5,7 @@ const MONTHS = [
 
 /** "2026-12-18" -> "December 18, 2026". Empty input stays empty (date left blank). */
 export function formatDate(iso: string): string {
-  const [y, m, d] = iso.split("-").map(Number);
-  if (!y || !m || !d) return "";
-  return `${MONTHS[m - 1]} ${d}, ${y}`;
+  const [y, m] = iso.split("-").map(Number);
+  if (!y || !m) return "";
+  return `${MONTHS[m - 1]}, ${y}`;
 }

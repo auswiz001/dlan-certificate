@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Cinzel, EB_Garamond, Great_Vibes, Montserrat } from "next/font/google";
 import "./globals.css";
-
+import PasscodeGate from "@/components/PASSCODEGate";
 const title = Cinzel({ subsets: ["latin"], weight: ["700"], variable: "--font-title" });
 const serif = EB_Garamond({
   subsets: ["latin"],
@@ -20,7 +20,11 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${title.variable} ${serif.variable} ${script.variable} ${ui.variable}`}>
-      <body>{children}</body>
+      <body>
+        <PasscodeGate>
+          {children}
+        </PasscodeGate>
+      </body>
     </html>
   );
 }
