@@ -71,7 +71,7 @@ export default function PasscodeGate({ children }: { children: ReactNode }) {
           box-shadow: 0 1px 2px rgba(18, 39, 89, 0.1), 0 22px 44px -22px rgba(18, 39, 89, 0.28);
         }
         .gate-card h1 { margin: 0; font-size: 24px; font-weight: 500; color: #262626; }
-        .gate-card p { margin: 6px 0 22px; font-size: 14px; color: #8b8b8b; }
+        .gate-card p { margin: 6px 0 22px; font-size: 16px; color: #8b8b8b; }
         .gate-input {
           width: 100%; height: 58px; padding: 0 0 0 0.5em;
           font: inherit; font-size: 26px; letter-spacing: 0.5em; text-align: center;
